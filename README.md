@@ -7,7 +7,7 @@
 
 - 🎓 Pre-final year CSE student at CVR College of Engineering
 - 💻 Aspiring software developer, passionate about building web apps and solving real-world problems through software
-- 🌱 Currently improving my DSA skills in Java, with 300+ problems solved on LeetCode
+- 🌱 Currently improving my DSA skills in Java, with 400+ problems solved on LeetCode
 - 👨‍💻 Working on projects using the **MERN Stack** (MongoDB, Express.js, React, Node.js)
 - 🤝 Contributed to GSSoC'26 as a open source contributor
 - 📫 Reach me at: dahagamsreeshanth@gmail.com
